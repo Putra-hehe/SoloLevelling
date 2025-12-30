@@ -1,0 +1,6 @@
+/* System UI Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+:root {
+  --font-system: 'Share Tech Mono', 'Courier New', monospace;
+}
